@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Bandsintown is a concert discovery platform that connects fans with live music events through a REST API for accessing artist event listings, venue information, and fan notification management. The platform serves as the largest database of upcoming concert listings and concert tickets, enabling artists, developers, and partners to display tour dates, retrieve artist metadata, filter events by date range, and drive fan engagement through RSVP and notification tracking. API access requires an app_id parameter obtained through the Bandsintown for Artists account settings or via a partnership request for broader integration use cases.
+Bandsintown is the world’s leading live‑music discovery platform, helping concert‑goers connect with their favorite artists. Through a REST API developers can access artist event listings, venue information, and fan‑notification management. The service powers the largest database of upcoming concert listings and tickets, enabling partners to display tour dates, retrieve artist metadata, filter events by date range, and drive fan engagement via RSVP and notifications. It also offers community features such as fan reviews, concert photos, and exclusive content, fostering a vibrant musical community. API access requires an app_id obtained via the Bandsintown for Artists account settings or a partnership request for broader integration use cases.
 
 **Areas:** Concerts · Live Music · Event · Artists · Venues · Music Discovery · tour dates · Ticketing · fan notifications · Entertainment
 
@@ -87,11 +87,13 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Bandsintown Agentic Access](https://apis.io/agentic-access/bandsintown/bandsintown-agentic-access/)
 
-#### JSON Schema (4)
+#### JSON Schema (6)
 
 The data models the API reads and writes.
 
 - [ArtistData](https://apis.io/schemas/bandsintown/artist-data/)
+- [ArtistData](https://apis.io/schemas/bandsintown/bandsintown-artist-data/)
+- [EventData](https://apis.io/schemas/bandsintown/bandsintown-event-data/)
 - [EventData](https://apis.io/schemas/bandsintown/event-data/)
 - [OfferData](https://apis.io/schemas/bandsintown/offer-data/)
 - [VenueData](https://apis.io/schemas/bandsintown/venue-data/)
@@ -116,11 +118,12 @@ Postman and Open Collection request collections.
 - [Bandsintown artist events API](https://apis.io/collections/bandsintown/open-bandsintown-artist-events-api/)
 - [Bandsintown artist events artist information API](https://apis.io/collections/bandsintown/open-bandsintown-artist-information-api/)
 
-#### Governance rules (1)
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [Bandsintown — jsonschema rules](https://apis.io/rules/bandsintown/bandsintown-jsonschema-spectral-rules/)
+- [Bandsintown API Rules](https://apis.io/rules/bandsintown/bandsintown-rules/)
 
 #### Security (1)
 
@@ -161,7 +164,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 37.8** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 37.8** — thin · rubric 0.25.0 · scored 2026-10-23
 
 | Facet | Score |
 |---|---|
@@ -172,7 +175,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Developer ergonomics | 45.2 |
 | Access clarity | 26.3 |
 
-**Agent readiness 20.7** — agent-aware
+**Agent readiness 19.9** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -195,6 +198,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | na |
 
 **Regulatory alignment 24.5** — Horizontal (data, software, accessibility, platform)
 
